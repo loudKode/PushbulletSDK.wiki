@@ -5,24 +5,24 @@
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.PushbulletSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.PushbulletSDK)<br>
 
 # Functions:
-`UserInfo	`
-`Device - Delete`
-`Device - Create`
-`Device - Update`
-`Device - List`
-`Channel - Mute`
-`Channel - Leave`
-`Channel - Join`
-`Channel - List`
-`Push - Upload`
-`Push - List`
-`Push - SendToDevice`
-`Push - SendToEmail`
-`Push - SendToChannel`
-`Push - SendToAllAppUsers`
-`Push - MarkedAsSeen`
-`Push - Delete`
-`Push - Clear`
+* UserInfo	
+* Device - Delete
+* Device - Create
+* Device - Update
+* Device - List
+* Channel - Mute
+* Channel - Leave
+* Channel - Join
+* Channel - List
+* Push - Upload
+* Push - List
+* Push - SendToDevice
+* Push - SendToEmail
+* Push - SendToChannel
+* Push - SendToAllAppUsers
+* Push - MarkedAsSeen
+* Push - Delete
+* Push - Clear
 
 # Example:
 **get access token**
