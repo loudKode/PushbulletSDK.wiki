@@ -184,5 +184,5 @@ Catch ex As PushbulletSDK.PushbulletException
 End Try
 ```
 > 
-https://github.com/loudKode/PushbulletSDK/blob/master/PushbulletSDK/PushbulletSDK/PClient.cs#L13-L29
+https://github.com/loudKode/PushbulletSDK/blob/master/PushbulletSDK/PushbulletSDK/PClient.cs/app/.npmrc#L13-L29
 > 
