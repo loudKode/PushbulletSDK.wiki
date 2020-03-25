@@ -12,9 +12,9 @@
 <br />
 <a href="https://visualstudio.microsoft.com/vs/older-downloads/">Visual Studio 2017</a>
 </td>
-<td><a href="https://github.com/"><img src="https://github.com/icon.png?raw=true"></a>
+<td><a href="https://www.nuget.org/packages/DeQmaTech.PushbulletSDK"><img src="https://i.postimg.cc/gjYM286f/Nuget-logo1.png"></a>
 <br />
-<a href="https://github.com">xyz</a>
+<a href="https://www.nuget.org/packages/DeQmaTech.PushbulletSDK">nuget</a>
 </td>
 <td><a href="https://github.com/"><img src="https://github.com/Icon/icon.png?raw=true"></a>
 <br />
