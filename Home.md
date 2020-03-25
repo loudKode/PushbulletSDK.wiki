@@ -5,6 +5,24 @@
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.PushbulletSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.PushbulletSDK)<br>
 
+<table>
+<tr>
+<td>
+<a href="https://visualstudio.microsoft.com/vs/older-downloads/"><img src="https://i.postimg.cc/3wXQcjjG/VS2017-Banner.png"></a>
+<br />
+<a href="https://visualstudio.microsoft.com/vs/older-downloads/">Visual Studio 2017</a>
+</td>
+<td><a href="https://github.com/"><img src="https://github.com/icon.png?raw=true"></a>
+<br />
+<a href="https://github.com">xyz</a>
+</td>
+<td><a href="https://github.com/"><img src="https://github.com/Icon/icon.png?raw=true"></a>
+<br />
+<a href="https://github.com">abc</a>
+</td>
+</table>
+
+
 **Features**
 * Assemblies for .NET 4.5.2 and .NET Standard 2.0
 * Just one external reference (Newtonsoft.Json)
