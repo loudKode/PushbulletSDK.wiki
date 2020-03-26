@@ -54,7 +54,7 @@
 # Example:
 **get access token**
 ```vb.net
-Dim rslt = PushbulletSDK.GetToken.Get_Token("ClientID", "RedirectUrl")
+Dim rslt = PushbulletSDK.Authentication.GetToken("ClientID", "RedirectUrl")
 ```
 
 **set client**
