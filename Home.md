@@ -31,25 +31,32 @@
 * Proxy Support
 * Upload/Download cancellation support
 
-# Functions:
-* UserInfo	
-* Device - Delete
-* Device - Create
-* Device - Update
-* Device - List
-* Channel - Mute
-* Channel - Leave
-* Channel - Join
-* Channel - List
-* Push - Upload
-* Push - List
-* Push - SendToDevice
-* Push - SendToEmail
-* Push - SendToChannel
-* Push - SendToAllAppUsers
-* Push - MarkedAsSeen
-* Push - Delete
-* Push - Clear
+# List of functions:
+**Token**
+GetToken
+
+**Device**	
+Delete
+Create
+Update
+List
+
+**Channel**
+Mute
+Leave
+Join
+List
+
+**Push**
+1. Upload
+1. List
+1. SendToDevice
+1. SendToEmail
+1. SendToChannel
+1. SendToAllAppUsers
+1. MarkedAsSeen
+1. Delete
+1. Clear
 
 # Example:
 **get access token**
