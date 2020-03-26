@@ -16,9 +16,9 @@
 <br />
 <a href="https://www.nuget.org/packages/DeQmaTech.PushbulletSDK">nuget</a>
 </td>
-<td><a href="https://github.com/"><img src="https://github.com/Icon/icon.png?raw=true"></a>
+<td><a href="https://github.com/loudKode/PushbulletSDK/releases"><img src="https://i.postimg.cc/TPXsYk57/dot-net-png-7.png"></a>
 <br />
-<a href="https://github.com">abc</a>
+<a href="https://github.com/loudKode/PushbulletSDK/releases">4.5.2 / 2.0 / 2.1</a>
 </td>
 </table>
 
