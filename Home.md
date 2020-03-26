@@ -23,7 +23,7 @@
 </table>
 
 
-**Features**
+# Features
 * Assemblies for .NET 4.5.2 and .NET Standard 2.0 and .NET Core 2.1
 * Just one external reference (Newtonsoft.Json)
 * Easy installation using NuGet
