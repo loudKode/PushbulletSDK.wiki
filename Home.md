@@ -191,6 +191,3 @@ Catch ex As PushbulletSDK.PushbulletException
   MsgBox(ex.Message)
 End Try
 ```
-> 
-https://github.com/loudKode/PushbulletSDK/blob/741a2580b899886639c9b3e71fd7763af28b0a59#diff-b7a76dbd446876af9684331bbdc30975#L13-L29
-> 
