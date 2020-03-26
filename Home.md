@@ -33,19 +33,19 @@
 
 # List of functions:
 **Token**
-GetToken
+1. GetToken
 
 **Device**	
-Delete
-Create
-Update
-List
+1. Delete
+1. Create
+1. Update
+1. List
 
 **Channel**
-Mute
-Leave
-Join
-List
+1. Mute
+1. Leave
+1. Join
+1. List
 
 **Push**
 1. Upload
