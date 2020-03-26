@@ -32,31 +32,31 @@
 * Upload/Download cancellation support
 
 # List of functions:
-**Token**
-* GetToken
+> **Token**
+> * GetToken
 
-**Device**	
-* Delete
-* Create
-* Update
-* List
+> **Device**	
+> * Delete
+> * Create
+> * Update
+> * List
 
-**Channel**
-* Mute
-* Leave
-* Join
-* List
+> **Channel**
+> * Mute
+> * Leave
+> * Join
+> * List
 
-**Push**
-* Upload
-* List
-* SendToDevice
-* SendToEmail
-* SendToChannel
-* SendToAllAppUsers
-* MarkedAsSeen
-* Delete
-* Clear
+> **Push**
+> * Upload
+> * List
+> * SendToDevice
+> * SendToEmail
+> * SendToChannel
+> * SendToAllAppUsers
+> * MarkedAsSeen
+> * Delete
+> * Clear
 
 
 # Code simple:
