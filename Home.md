@@ -33,32 +33,33 @@
 
 # List of functions:
 **Token**
-1. GetToken
+* GetToken
 
 **Device**	
-1. Delete
-1. Create
-1. Update
-1. List
+* Delete
+* Create
+* Update
+* List
 
 **Channel**
-1. Mute
-1. Leave
-1. Join
-1. List
+* Mute
+* Leave
+* Join
+* List
 
 **Push**
-1. Upload
-1. List
-1. SendToDevice
-1. SendToEmail
-1. SendToChannel
-1. SendToAllAppUsers
-1. MarkedAsSeen
-1. Delete
-1. Clear
+* Upload
+* List
+* SendToDevice
+* SendToEmail
+* SendToChannel
+* SendToAllAppUsers
+* MarkedAsSeen
+* Delete
+* Clear
 
-# Example:
+
+# Code simple:
 **get access token**
 ```vb.net
 Dim rslt = PushbulletSDK.Authentication.GetToken("ClientID", "RedirectUrl")
