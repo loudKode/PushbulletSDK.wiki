@@ -34,16 +34,19 @@
 # List of functions:
 **Token**
 * GetToken
+
 **Device**	
 * Delete
 * Create
 * Update
 * List
+
 **Channel**
 * Mute
 * Leave
 * Join
 * List
+
 **Push**
 * Upload
 * List
